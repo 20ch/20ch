@@ -10,7 +10,7 @@
   <img src="art/label-day.svg" width="100%" alt="Museum label with my contributions, active days, longest streak, busiest day and languages over the last year.">
 </picture>
 
-<br><br>
+<br>
 
 <a href="https://github.com/20ch/Nox"><img src="art/nox.svg" width="100%" alt="Nox, a tiny notch companion for your Mac, written in Rust"></a>
 
